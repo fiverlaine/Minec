@@ -1,0 +1,5 @@
+{
+  "name": "VoxelCraft Explorer",
+  "description": "A simple voxel-based world exploration and building game built with React and Three.js. Explore procedurally generated terrain, break and place blocks, and fly around the world in first or third-person perspective.",
+  "requestFramePermissions": []
+}
